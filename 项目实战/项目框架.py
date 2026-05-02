@@ -5,7 +5,10 @@ import plotly.express as px
 import pandas as pd
 
 # 加载数据 - 使用正确的路径格式
-df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv')
+# df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv')
+
+# 示例：若检测到编码为 GBK
+df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv', encoding='gbk')
 
 # 初始化Dash应用
 app = dash.Dash(__name__)
@@ -96,4 +99,5 @@ def update_graphs(patient_id, start_date, end_date):
 
 # 运行应用
 if __name__ == '__main__':
-    app.run_server(debug=True)
+    # app.run_server(debug=True)
+    app.run(debug=True)

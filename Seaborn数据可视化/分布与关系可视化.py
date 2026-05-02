@@ -9,7 +9,9 @@ plt.rcParams['axes.unicode_minus'] = False    # 解决负号显示问题
 
 # 加载数据
 # 方式1：如果你已经下载了前面的rehabilitation_data.csv文件
-df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv')
+# df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv')
+# 示例：若检测到编码为 GBK
+df = pd.read_csv(r'D:\Downloads\rehabilitation_data.csv', encoding='gbk')
 
 # 创建一个新的数据框，添加所需的列
 data = pd.DataFrame({
